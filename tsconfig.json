@@ -4,14 +4,30 @@
     "strict": true,
     "paths": {
       "@/*": [
+        "./src/*",
         "./*"
+      ],
+      "@/features/*": [
+        "./src/modules/features/*"
+      ],
+      "@/components/*": [
+        "./src/components/*"
+      ],
+      "@/modules/*": [
+        "./src/modules/*"
+      ],
+      "@/hooks/*": [
+        "./src/hooks/*"
+      ],
+      "@/assets/*": [
+        "./assets/*"
       ]
     }
   },
   "include": [
     "**/*.ts",
     "**/*.tsx",
-    ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "src/**/*.ts",
+    "src/**/*.tsx"
   ]
 }
